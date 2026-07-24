@@ -1,5 +1,15 @@
 {
   "dependencies": {
+    "com.aassder95.unitytools.ui": {
+      "version": "https://github.com/aassder95/UnityTools.git?path=/UnityTools/Packages/com.aassder95.unitytools.ui#unitytools-ui/v2.0.0",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.ugui": "1.0.0",
+        "com.unity.textmeshpro": "3.0.7"
+      },
+      "hash": "3209c63c0b0dd3b6400f94ac3846bac6a49707fc"
+    },
     "com.unity.burst": {
       "version": "1.8.21",
       "depth": 1,
